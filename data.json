@@ -194,8 +194,8 @@
   {
    "slot": 10,
    "id": "chess",
-   "title": "Coming soon",
-   "path": "/chess/",
+   "title": "Stealth / Secrecy",
+   "path": "/stealth-secrecy/",
    "repo": "cedwyn-chess",
    "release_count": 0,
    "branches": [

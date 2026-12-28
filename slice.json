@@ -1,0 +1,1567 @@
+{
+ "schema": "cedwyn-federated-slice/1",
+ "webapp": {
+  "slot": 40,
+  "id": "releases",
+  "title": "The Release Machine",
+  "path": "/releases/",
+  "repo": "unclehowell/cedwyn-releases",
+  "canonical": "https://bucklerfamily.estate/releases/"
+ },
+ "generated_from": "data.json (this repo) by sync_slice.py — do not hand-edit",
+ "as_of": "2026-12-25",
+ "method": "GitHub Releases count per corresponding repo (releases.atom, verified against GitHub API for repos with releases); branches via git ls-remote; GAP = no corresponding repo identified in split-repos.json/webapps manifest",
+ "central_catalogue": {
+  "records_cited": [],
+  "note": "No catalogue (EV) records are cited by this webapp's source (checked 27 Dec 2026), so none are held here. Registry fields slot/title/path/repo are central-owned and reach this slice only through the sync that regenerates data.json; a title corrected centrally (e.g. slot 10) must flow down that sync, not be patched in two places."
+ },
+ "totals": {
+  "slots": 71,
+  "github_releases": 10,
+  "ever_released": 3,
+  "never_released": 64,
+  "gap_no_repo": 4
+ },
+ "apps": [
+  {
+   "slot": 1,
+   "id": "docs",
+   "title": "Docs · Evidence Catalogue",
+   "path": "/docs/",
+   "repo": "cedwyn-docs",
+   "release_count": 0,
+   "branches": [
+    "catalogue-change/ev-0284-20261106",
+    "docs/dashboard-overview-20261119",
+    "docs/metric-drilldowns-20261119",
+    "fix/ev-0392-agenda-pdf-path",
+    "leads/1792-1815-archive-catalogue-leads",
+    "main",
+    "problems/owner-name-mailbox-line"
+   ],
+   "branch_count": 7,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "28644d171509db6c248d8689135f14eafacabc299ef14f98e5cc1871794b098e"
+  },
+  {
+   "slot": 2,
+   "id": "wayback",
+   "title": "Wayback Vault",
+   "path": "/wayback/",
+   "repo": "cedwyn-wayback",
+   "release_count": 0,
+   "branches": [
+    "archive-canfod-db-e-1-8-1-2",
+    "catalogue-canfod-plan-19-capture-20261119",
+    "credibility/archive-notice-2026-12-03",
+    "fix/index-lcc-agenda-pdf",
+    "main",
+    "wayback"
+   ],
+   "branch_count": 6,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "078c616245de4a87dfcea0895e1c57f77face3b271aac291712809cc21f2fcc3"
+  },
+  {
+   "slot": 3,
+   "id": "maps",
+   "title": "Map Room",
+   "path": "/maps/",
+   "repo": "cedwyn-maps",
+   "release_count": 0,
+   "branches": [
+    "audit/parcel-interest-qualifiers-2026-11-07",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "0a3a80633a68b8ee499d22bb4e2f67081085e9c22f623978cae03234515a8cd4"
+  },
+  {
+   "slot": 4,
+   "id": "infographic",
+   "title": "The Land Changing Hands",
+   "path": "/infographic/",
+   "repo": "cedwyn-infographic",
+   "release_count": 0,
+   "branches": [
+    "claude/title-chain-register-schema",
+    "main",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "bbfb4f44732c878370dffe04cd1b1fecd34ff41c495b93682f08eac177f61a92"
+  },
+  {
+   "slot": 5,
+   "id": "ebooks",
+   "title": "E-book Shelf",
+   "path": "/ebooks/",
+   "repo": "cedwyn-ebooks",
+   "release_count": 2,
+   "branches": [
+    "fix/bundle-page-count",
+    "fix/pdf-modal-reader-0.1.1",
+    "fix/pdf-modal-redirect-0.1.2",
+    "fix/release-job-condition-0.1.1",
+    "fix/shelf-stale-tour-and-map-label",
+    "fix/william-buckler-death-date-20261115",
+    "main",
+    "night/2026-11-06-sales",
+    "publication-identity-graph",
+    "review/neutral-fcg-ebook-title-2026-11-14",
+    "review/rduq-ebook-route-2026-11-14"
+   ],
+   "branch_count": 11,
+   "releases_per_branch": {
+    "(commit target — no branch recorded)": 2
+   },
+   "latest": {
+    "tag": "v0.1.2",
+    "name": "E-book Shelf v0.1.2",
+    "target": "f8ba0ec6b8d755b9b4e00226b902c1ddd5460566",
+    "published": "2026-11-19T02:43:22Z",
+    "url": "https://github.com/unclehowell/cedwyn-ebooks/releases/tag/v0.1.2"
+   },
+   "releases": [
+    {
+     "tag": "v0.1.2",
+     "name": "E-book Shelf v0.1.2",
+     "target": "f8ba0ec6b8d755b9b4e00226b902c1ddd5460566",
+     "published": "2026-11-19T02:43:22Z",
+     "url": "https://github.com/unclehowell/cedwyn-ebooks/releases/tag/v0.1.2"
+    },
+    {
+     "tag": "v0.1.1",
+     "name": "E-book Shelf v0.1.1",
+     "target": "9f9b4a56b1d333642776a7b39ac0ef72161071dd",
+     "published": "2026-11-19T02:35:54Z",
+     "url": "https://github.com/unclehowell/cedwyn-ebooks/releases/tag/v0.1.1"
+    }
+   ],
+   "sha256": "77765e494ec3d38c7fda3164fff792c6942d9dd3b9bece896b9d915e5cc518fa"
+  },
+  {
+   "slot": 6,
+   "id": "story",
+   "title": "The Story & Documentary",
+   "path": "/story/",
+   "repo": "cedwyn-story",
+   "release_count": 0,
+   "branches": [
+    "catalogue-2026-11-hmlr-moj-responses",
+    "fix/william-buckler-death-date-20261115",
+    "main",
+    "retire-cedwyn-manifest-20261128",
+    "work/story-accessibility-2026-11-12"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "faf25b934aac289c6da33940884185c8f8541e194b2876c92bad0e6dca804335"
+  },
+  {
+   "slot": 7,
+   "id": "thousand-cuts",
+   "title": "1000 Cuts",
+   "path": "/thousand-cuts/",
+   "repo": null,
+   "release_count": null,
+   "branches": [],
+   "branch_count": null,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "d2e91b06753e5516f57b4d214f988870174648fd667bed2fa0152c0233cfafca"
+  },
+  {
+   "slot": 8,
+   "id": "fb",
+   "title": "Farm Album",
+   "path": "/fb/",
+   "repo": "cedwyn-fb",
+   "release_count": 0,
+   "branches": [
+    "fix/billy-buckler-date-projections-20261212",
+    "fix/press-archive-item-share-metadata-20261212",
+    "fix/william-buckler-death-date-20261115",
+    "main"
+   ],
+   "branch_count": 4,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "e90f40d396c5be506c082fd9367aa23d8e966f43e24671297ffe94d17d25a6bb"
+  },
+  {
+   "slot": 9,
+   "id": "arcade",
+   "title": "Arcade",
+   "path": "/arcade/",
+   "repo": "cedwyn-arcade",
+   "release_count": 0,
+   "branches": [
+    "fix/arcade-noscript-meta-canonical-20261127",
+    "fix/william-buckler-death-date-20261115",
+    "main"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "cbc1d67e925f1b5442d0ccc041803ec292659d4871acf4c836c2b5bd7c6a5cd4"
+  },
+  {
+   "slot": 10,
+   "id": "chess",
+   "title": "Stealth / Secrecy",
+   "path": "/stealth-secrecy/",
+   "repo": "cedwyn-chess",
+   "release_count": 0,
+   "branches": [
+    "chatgpt/mobile-chess-footer-clearance-2026-12-01",
+    "fix/square-dialog-usable-viewport",
+    "main",
+    "night-site/2026-11-09-links",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "f4e3376a743bc1b7a33985aed9dff51e8760a05783e02a478c05093e28ddd91e"
+  },
+  {
+   "slot": 11,
+   "id": "csscpsg",
+   "title": "Grammar House",
+   "path": "/csscpsg/",
+   "repo": "cedwyn-csscpsg",
+   "release_count": 0,
+   "branches": [
+    "fix-src-dashboard-20261219",
+    "main",
+    "muse/chronology-to-2026-12-18",
+    "muse/csscpsg-header-188",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "220186d9a00f5fa650f6ceb997aa35f55be5fc4cd256267702a798af29e27b05"
+  },
+  {
+   "slot": 12,
+   "id": "courtdrills",
+   "title": "Court Drills",
+   "path": "/courtdrills/",
+   "repo": "cedwyn-courtdrills",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "32d0daef24e0a679f2408bfefd2942f8c6ee580318a75255886d596c8857f23f"
+  },
+  {
+   "slot": 13,
+   "id": "fcg",
+   "title": "FCG · Fraud, Concealment and Government involvement",
+   "path": "/fcg/",
+   "repo": "cedwyn-fcg",
+   "release_count": 0,
+   "branches": [
+    "automated/case-source-banner-46382974628",
+    "claude/fcg-clock-labels-2026-11-29",
+    "claude/threshold-matrix-draft",
+    "disclaimer-independent-senedd-inquiry",
+    "fcg-clearance-compact-ui-not-yet-scored",
+    "fcg-fix",
+    "finish/senedd-remit-and-banner-script",
+    "main",
+    "maintenance/run-banner-rewrite",
+    "research/correct-hmlr-registration-record-status",
+    "research/schedule8-and-1971-os-map",
+    "review/rduq-route-rebrand-2026-11-14"
+   ],
+   "branch_count": 12,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "0d841a0bcc6eca507167b3c1b9a5e179e19332c06345d557a4ec52c4575ba7a6"
+  },
+  {
+   "slot": 14,
+   "id": "oldbill",
+   "title": "Old Bill · Who Gained, Who Lost",
+   "path": "/oldbill/",
+   "repo": "cedwyn-oldbill",
+   "release_count": 0,
+   "branches": [
+    "docs/active-site-source-correction-2026-11-29",
+    "fix/236-comb-left-label",
+    "fix/oldbill-static-first-paint-2026-11-29",
+    "main",
+    "reassess-parcel-title-model",
+    "safety/withdraw-public-damages-20261212"
+   ],
+   "branch_count": 6,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "90c3e4f8e420c6cf6a411fcb5131d08eb23d2675408a128648d58a1c0ea8bc71"
+  },
+  {
+   "slot": 15,
+   "id": "accounts",
+   "title": "Counting House",
+   "path": "/accounts/",
+   "repo": "cedwyn-accounts",
+   "release_count": 0,
+   "branches": [
+    "feat/current-disclosure-redress-workbench",
+    "fix/slotnav-worker-20261130",
+    "main",
+    "quotes-not-paid"
+   ],
+   "branch_count": 4,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "538e77e15bb1510d191457ef6cfd0cfaf64da6945793cf583976f9c254fe7894"
+  },
+  {
+   "slot": 16,
+   "id": "authorities",
+   "title": "Public Authorities & Council Chamber",
+   "path": "/authorities/",
+   "repo": "cedwyn-authorities",
+   "release_count": 0,
+   "branches": [
+    "claude/slot17-catalogue-view",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "d01911a15152ca4b8b53d60e60a9a1e8ccfd7de252d8bc50b3ed69d6002566bf"
+  },
+  {
+   "slot": 17,
+   "id": "wdtk",
+   "title": "FOI Requests",
+   "path": "/wdtk/",
+   "repo": "cedwyn-wdtk",
+   "release_count": 0,
+   "branches": [
+    "main",
+    "maintenance/document-wdtk-split-source-2026-11-06"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "eaed50c6e2412899a71358cc280ed37b003f43edb850cb3aa044617e6c3c5e2f"
+  },
+  {
+   "slot": 18,
+   "id": "review",
+   "title": "Independent Review",
+   "path": "/review/",
+   "repo": "cedwyn-review",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "a51229a4bc1e3d2a7a5b9c36d6c090969a9946a6a01c3e224ab90d5f1392a815"
+  },
+  {
+   "slot": 19,
+   "id": "research",
+   "title": "Research Library",
+   "path": "/research/",
+   "repo": "cedwyn-research",
+   "release_count": 0,
+   "branches": [
+    "audit/parcel-interest-qualifiers-2026-11-07",
+    "docs/fix-mirror-source-2026-11-13",
+    "fix/41-research-search-route",
+    "fix/agenda-artifact-pdf-link",
+    "fix/billy-death-wake-1990-clarity",
+    "fix/ev0274-identity-status-alignment",
+    "main",
+    "research/docco-llandough-foundation-tradition-20261212"
+   ],
+   "branch_count": 8,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "71a583778bf1c6b0f2f41b89aeef9e57cf5dc93a9c48d591047d8eaef026b4fb"
+  },
+  {
+   "slot": 20,
+   "id": "qa",
+   "title": "Q&A Hall",
+   "path": "/qa/",
+   "repo": "cedwyn-qa",
+   "release_count": 0,
+   "branches": [
+    "feat/qa-dashboard-brand",
+    "fix/qa-dashboard-contrast",
+    "fix/william-buckler-death-date-20261115",
+    "main",
+    "qa/gmail-reconciliation-2026-12-03",
+    "update-tna-house-lords-qa-2026-12-05"
+   ],
+   "branch_count": 6,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "8d8054f7662d6d2cc509ee32dd63f6e4514a3f26fa9543905e9b14a4ed16a7c7"
+  },
+  {
+   "slot": 21,
+   "id": "projects",
+   "title": "Project Office",
+   "path": "/projects/",
+   "repo": "cedwyn-projects",
+   "release_count": 0,
+   "branches": [
+    "autonomy/estate-project-office-2026-11",
+    "credibility/bpvsbuckler-2026-12-03",
+    "feat/programme-gauges",
+    "feat/projects-hygiene-checks",
+    "main",
+    "prince2-2027-baseline",
+    "retire-cedwyn-manifest-20261128",
+    "work/continuity-flywheel-prince2-2026-11-11",
+    "work/sp-reopen-trigger-readiness-2026-12-21"
+   ],
+   "branch_count": 9,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "d22f916cdcd49032b153b58d59b93031ae7a07f9ddb9fd2aaa81db9d88c5d6e3"
+  },
+  {
+   "slot": 22,
+   "id": "app",
+   "title": "Case Office",
+   "path": "/app/",
+   "repo": "cedwyn-app",
+   "release_count": 0,
+   "branches": [
+    "credibility/case-office-2026-12-03",
+    "main",
+    "pally/case-office-heading-too"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "071205dee2f70780c611effea54c281d2d912c759dfb2862d55b2a79e8ee98d7"
+  },
+  {
+   "slot": 23,
+   "id": "chat",
+   "title": "Ask the Archive",
+   "path": "/chat/",
+   "repo": "cedwyn-chat",
+   "release_count": 0,
+   "branches": [
+    "docs/fix-split-source-2026-11-13",
+    "feat/atisn-26-0075-reference-2026-11-16",
+    "fix/coming-soon-title-noindex",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06",
+    "pally/coming-soon-chat-2026-11-09"
+   ],
+   "branch_count": 6,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "68ebb7aa273c5b3aaef5ffff4aeee63998748c356f942300408b12d3c7158799"
+  },
+  {
+   "slot": 24,
+   "id": "watchtower",
+   "title": "Watchtower",
+   "path": "/watchtower/",
+   "repo": "cedwyn-watchtower",
+   "release_count": 0,
+   "branches": [
+    "add-canfod-db-e-1-8-1-2",
+    "add-canfod-plan-19-wayback-capture-20261119",
+    "correct-canfod-copy-link",
+    "feat/judicial-citation-observatory",
+    "feat/party-coverage-register",
+    "feat/watchtower-dot-modal-cleanup",
+    "fix-glamorgan-party-watch-url-20261119",
+    "fix/continue-incomplete-wayback-week",
+    "fix/forward-wayback-continue",
+    "fix/guarded-wayback-status-trigger",
+    "fix/institution-party-pages-20261118",
+    "fix/party-targets-and-live-archiver-20261118",
+    "fix/report-wayback-continuation-result",
+    "fix/watchtower-mobile-record-table-scroll",
+    "idle/atisn27021-catalogue-links",
+    "idle/watchtower-390-records-table",
+    "main",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 18,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "7bdbd24d887104aaff7878aa3a3c10d80a0baf5f070a48f698d482bf37de1ef9"
+  },
+  {
+   "slot": 25,
+   "id": "email",
+   "title": "Post Office & Calendar",
+   "path": "/email/",
+   "repo": "cedwyn-emails",
+   "release_count": 0,
+   "branches": [
+    "main",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "4b28d02049c909dfe7fd34e3f37d05f8f6ca1957de584210b268863f15319700"
+  },
+  {
+   "slot": 26,
+   "id": "dartboard",
+   "title": "Disclosure Dartboard",
+   "path": "/dartboard/",
+   "repo": "cedwyn-dartboard",
+   "release_count": 7,
+   "branches": [
+    "change/williams-buckler-family-estate-rights",
+    "data/disclosure-snapshot-2026-11-21",
+    "data/tna-remote-research-route-2026-11-25",
+    "docs/align-split-repo-source-of-truth",
+    "feat/atisn-26-0075-disclosure-2026-11-16",
+    "fix/dartboard-browser-title",
+    "fix/dartboard-header-2026-12-19",
+    "fix/dartboard-static-header",
+    "fix/hmlr-request-closure-2026-11-24",
+    "fix/page-title-dartboard",
+    "fix/remote-catalogue-append-discovery",
+    "fix/remove-datro-ip-disclaimer-from-terms",
+    "fix/roadmap-lane-selection-stale-llandough",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06",
+    "paywalls-notes",
+    "records/nlw-1974-report-wales-2026-11-17",
+    "refresh-2026-12-03-inbox-agent-api",
+    "refresh/dartboard-2026-11-24",
+    "refresh/dartboard-2026-11-24-mainline",
+    "release/v1.0.0-catalogue-board",
+    "release/v1.0.3-inbox-agent-crawl",
+    "release/v1.0.4-thread-backfill",
+    "release/v1.0.5-agent-resource-aliases",
+    "site/snapshot-workflow",
+    "update/npcc-3065-ico-guidance-2026-11-20",
+    "update/request-status-hmlr-tna-2026-11-24"
+   ],
+   "branch_count": 27,
+   "releases_per_branch": {
+    "(commit target — no branch recorded)": 7
+   },
+   "latest": {
+    "tag": "v1.1.0",
+    "name": "Disclosure Dartboard v1.1.0",
+    "target": "15661c179540a745d5ee21798feba7a0d8197ee9",
+    "published": "2026-12-19T20:32:44Z",
+    "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.1.0"
+   },
+   "releases": [
+    {
+     "tag": "v1.1.0",
+     "name": "Disclosure Dartboard v1.1.0",
+     "target": "15661c179540a745d5ee21798feba7a0d8197ee9",
+     "published": "2026-12-19T20:32:44Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.1.0"
+    },
+    {
+     "tag": "v1.0.5",
+     "name": "Disclosure Dartboard v1.0.5",
+     "target": "7f56c240de283b2d5d4916edbff5659f0b121e94",
+     "published": "2026-12-03T19:02:21Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.0.5"
+    },
+    {
+     "tag": "v1.0.4",
+     "name": "Disclosure Dartboard v1.0.4",
+     "target": "1e098728b5166ed4e49c0d46414492c36961a812",
+     "published": "2026-12-03T18:48:03Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.0.4"
+    },
+    {
+     "tag": "v1.0.3",
+     "name": "Disclosure Dartboard v1.0.3",
+     "target": "24da20f9bfc749f72e6842f177b00f0033da543b",
+     "published": "2026-12-03T18:39:31Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.0.3"
+    },
+    {
+     "tag": "v1.0.2",
+     "name": "Disclosure Dartboard v1.0.2",
+     "target": "64c98f3276cfbb26562d0660d27b7ab03c5d3e87",
+     "published": "2026-12-03T15:23:51Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.0.2"
+    },
+    {
+     "tag": "v1.0.1",
+     "name": "Disclosure Dartboard v1.0.1",
+     "target": "9150a08ead5e8e43df568c5012fddc140ddd3f9c",
+     "published": "2026-12-01T17:56:23Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.0.1"
+    },
+    {
+     "tag": "v1.0.0",
+     "name": "Disclosure Dartboard v1.0.0",
+     "target": "0144fa17ba98170e281f8b2c634eb6d5267b90cb",
+     "published": "2026-12-01T17:49:00Z",
+     "url": "https://github.com/unclehowell/cedwyn-dartboard/releases/tag/v1.0.0"
+    }
+   ],
+   "sha256": "79a1a0cc6da90955b118619a2821e2e4ea325034477002ccf89bcf8e9f43a728"
+  },
+  {
+   "slot": 27,
+   "id": "estate",
+   "title": "Cedwyn Estate",
+   "path": "/estate/",
+   "repo": "cedwyn-estate",
+   "release_count": 0,
+   "branches": [
+    "fix/campus-webapp-links",
+    "fix/estate-hub-map-room-links",
+    "main"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "3d970b47d36e66ace2ddab6daf1d7ff652254f9f797d17c340f7f06f47679860"
+  },
+  {
+   "slot": 28,
+   "id": "directory",
+   "title": "Cedwyn Directory",
+   "path": "/directory/",
+   "repo": "cedwyn-directory",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "7793afa26cf46068173c2ce7007fa659afd2bc95d25d233df7f530717dc25510"
+  },
+  {
+   "slot": 29,
+   "id": "patagonia",
+   "title": "Great House Farm II · Patagonia",
+   "path": "/patagonia/",
+   "repo": "cedwyn-patagonia",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "1674e0c0627cc8e74c5e4d688243f4df0d65fb1a7e9bc745a324895d1813d0f6"
+  },
+  {
+   "slot": 30,
+   "id": "wales",
+   "title": "Virtual Tour · Wales",
+   "path": "/wales/",
+   "repo": "cedwyn-wales-3d",
+   "release_count": 0,
+   "branches": [
+    "chatgpt/fix-wales3d-destructuring-2026-12-01",
+    "claude/street-view-and-people-fix",
+    "docs/align-split-repo-source-of-truth",
+    "feat/dartboard-institution-toggles-20261218",
+    "feat/ty-mawr-interior-proxy",
+    "feat/ty-mawr-on-plot-209",
+    "feat/tymawr-model-on-plot-209",
+    "feature/1800s-multi-property-ghost-tour",
+    "feature/character-guide-event-locked-timeline",
+    "feature/timelapse-1877-present",
+    "fix/audio-h3-layout-loading-20261205",
+    "fix/autostart-sound-on-load-20261205",
+    "fix/full-event-narration",
+    "fix/full-event-narration-cache-bust",
+    "fix/guide-lipsync-and-opening",
+    "fix/inline-wales-engine-module-20261205",
+    "fix/narration-read-through",
+    "fix/restore-known-engine-entry-20261205",
+    "fix/same-origin-engine",
+    "fix/threejs-module-import-map-20261205",
+    "fix/wales-3d-destructuring-20261204",
+    "fix/wales-3d-quiet-score-and-guide-lipsync-20261205",
+    "fix/wales-engine-module-fetch-20261205",
+    "fix/wales-tour-defaults-layout-audio-20261205",
+    "fix/year-title-description-narration",
+    "ghost-mouth-alignment",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06",
+    "muse/remove-wordpress-links-2026-12-19",
+    "muse/wales-player-1979-2026-12-19",
+    "muse/wales-scale-netflix-chrome-2026-12-19",
+    "muse/wales-voice-all-stops-2026-12-19",
+    "overhaul/mobile-playback-ghost",
+    "restore-index-and-add-meta",
+    "tour-completeness-54-stops",
+    "verbatim-narration-illumination"
+   ],
+   "branch_count": 36,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "3f74eaf36efe960af8310198dcee576ec1ecac05c709c2b4a639cfff50ca5cfc"
+  },
+  {
+   "slot": 31,
+   "id": "shop",
+   "title": "Gift Shop & Marketplace",
+   "path": "/shop/",
+   "repo": "cedwyn-shop",
+   "release_count": 0,
+   "branches": [
+    "agent/headless-shop-mvp-20261109",
+    "agent/shop-product-images-mobile-20261108",
+    "agent/shop-size-type-fix-20261109",
+    "agent/shop-view-toggle-20261109",
+    "main",
+    "retire-cedwyn-manifest-20261128",
+    "work/nft-merch-stripe-prodigi-20261221"
+   ],
+   "branch_count": 7,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "a100bac359c60295415b9944406320bcdec56306341036ff5a744ee5c741e3a9"
+  },
+  {
+   "slot": 32,
+   "id": "familytree",
+   "title": "Family Tree",
+   "path": "/familytree/",
+   "repo": "cedwyn-familytree",
+   "release_count": 0,
+   "branches": [
+    "familytree-birth-index-20261219",
+    "familytree-family-names",
+    "familytree-silhouettes-v060",
+    "fix-family-tree-2026-12-19",
+    "fix/william-buckler-death-date-20261115",
+    "instinct/open-branches",
+    "main",
+    "muse/familytree-privacy-chrome-v070",
+    "muse/familytree-silhouettes",
+    "pally/ce-id-sync-20261220",
+    "pally/familytree-ambiguity-20261222",
+    "pally/familytree-v090-20261221"
+   ],
+   "branch_count": 12,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "fc7460b3986330f3f08a3a3bbcd33444e1c252ce1726fa16f43abf13678fcb0d"
+  },
+  {
+   "slot": 33,
+   "id": "kissed-frogs",
+   "title": "Kissed Frogs",
+   "path": "/kissed-frogs/",
+   "repo": "cedwyn-kissed-frogs",
+   "release_count": 0,
+   "branches": [
+    "main",
+    "muse/kf-newspaper-2026-12-19",
+    "muse/newspaper-exact-dates-2026-12-19"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "904ed91abdd9824f44c34c55879be9dff956ffe29cf19bfaf2fe20a3aef8e541"
+  },
+  {
+   "slot": 34,
+   "id": "whattheydontsay",
+   "title": "What They Don't Say",
+   "path": "/whattheydontsay/",
+   "repo": "cedwyn-whattheydontsay",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "3dce280fd268d8305f5ded15df9a4352af3b0faece3f90e406593bf006da7a3f"
+  },
+  {
+   "slot": 35,
+   "id": "blog",
+   "title": "Blog",
+   "path": "/blog/",
+   "repo": "cedwyn-blog",
+   "release_count": 0,
+   "branches": [
+    "chatgpt/plant-story-gallery-and-store-links-2026-12-01",
+    "fix/10-worker-v1.10.2",
+    "housekeeping/blog-source-link-host",
+    "main"
+   ],
+   "branch_count": 4,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "97cc1f476603b7c0758f7ec5ead8ee7e7a8768bae19af84eff32bec3abf13c87"
+  },
+  {
+   "slot": 36,
+   "id": "hubspot",
+   "title": "HubSpot · Task Control",
+   "path": "/hubspot/",
+   "repo": "cedwyn-hubspot",
+   "release_count": 0,
+   "branches": [
+    "feature/google-calendar-hubsync",
+    "fix/william-buckler-date-clarification-20261115",
+    "main"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "cf817b193e57f7a04273ff2cc401220de35f7134ec5379b41ce2333d051d01e2"
+  },
+  {
+   "slot": 37,
+   "id": "that-old-chestnut",
+   "title": "That Old Chestnut",
+   "path": "/that-old-chestnut/",
+   "repo": "cedwyn-that-old-chestnut",
+   "release_count": 0,
+   "branches": [
+    "claude/slot-38-docs",
+    "fix/reply-dates-2026-11-19",
+    "latest-mail-3-24-nov-2026",
+    "main",
+    "muse/chestnut-cycle-twice-as-long-2026-12-19",
+    "muse/chestnut-dating-2026-12-19",
+    "muse/chestnut-fixed-comment-area-2026-12-19",
+    "muse/radar-only-redesign-2026-12-19"
+   ],
+   "branch_count": 8,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "04ac876ace9568aa32714db8fc7a018178f663caf704e4dd3b440610254d85e1"
+  },
+  {
+   "slot": 38,
+   "id": "forensic",
+   "title": "Forensic Assessments",
+   "path": "/forensic/",
+   "repo": "cedwyn-forensic",
+   "release_count": 0,
+   "branches": [
+    "assessment/hugh-james-loosemores-2026-11-19",
+    "audit/parcel-interest-qualifiers-2026-11-07",
+    "feat/atisn-26-0075-forensic-2026-11-16",
+    "fix/national-archives-fa-version",
+    "forensic/her-audit-governance-2026-11-12",
+    "forensic/national-archives-audit-2026-11-10",
+    "forensic/national-archives-external-citations-2026-11-10",
+    "forensic/national-archives-summary-consistency-2026-11-10",
+    "forensic/refresh-2026-12-04",
+    "main",
+    "muse/forensic-gauge-dashboard-2026-12-19",
+    "update-house-of-lords-archive-chain-2026-12-05"
+   ],
+   "branch_count": 12,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "487dbe1c9cbb24dead60aebb9e53081a50297c966433d4ce2ee8b72354620e33"
+  },
+  {
+   "slot": 39,
+   "id": "mr-wolf",
+   "title": "Mr Wolf",
+   "path": "/mr-wolf/",
+   "repo": "cedwyn-mr-wolf",
+   "release_count": 0,
+   "branches": [
+    "docs/fix-split-source-2026-11-13",
+    "fix-d1-quota-preview-2026-12-06",
+    "fix-missing-index-fallback-2026-12-06",
+    "fix/changelog-link-path-20261120",
+    "fix/mr-wolf-triage-clarity-v3.0.1",
+    "gauges-v2",
+    "legal-threshold-v2.1.0-preview",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06",
+    "mr-wolf",
+    "mw-4.0-legal-tree",
+    "mw-4.0-tree",
+    "mw-4.0.1-absolute-fetch",
+    "mw11-1974-squeeze",
+    "mw11-argument",
+    "rank-by-our-case",
+    "refresh-evidence-2026-12-06",
+    "remove-header-tagline",
+    "update/proof-position-1982-83-registration",
+    "v2.3.0-diligence",
+    "v3.0.0-evidence-only"
+   ],
+   "branch_count": 21,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "f95ad3d91c5e26d2d455cec6786da298e6b326fd0414b15445047e3d1129e4c6"
+  },
+  {
+   "slot": 40,
+   "id": "releases",
+   "title": "The Release Machine",
+   "path": "/releases/",
+   "repo": "cedwyn-releases",
+   "release_count": 0,
+   "branches": [
+    "docs/align-split-repo-source-of-truth",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "ed2e4a5137f12ffce89dcbc15def4429d89379307b0b019476573dede63407c6"
+  },
+  {
+   "slot": 41,
+   "id": "tithe-h3",
+   "title": "Tithe H3",
+   "path": "/tithe-h3/",
+   "repo": "cedwyn-tithe-h3",
+   "release_count": 0,
+   "branches": [
+    "audit/parcel-interest-qualifiers-2026-11-07",
+    "docs/fix-split-source-2026-11-13",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06",
+    "pilot/tithe-h3-api-contract-20261106"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "35aeaaf26d6b29e894f1562c6a0e3779b4bd79dab2d8e356d42b093fc6a17a53"
+  },
+  {
+   "slot": 42,
+   "id": "cloudflare",
+   "title": "Cloudflare",
+   "path": "/cloudflare/",
+   "repo": "cedwyn-cloudflare",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "c82d2a90a00fbbf74cd273944cdd65ead6cd9d3b5ef6182776f3cce61a833217"
+  },
+  {
+   "slot": 43,
+   "id": "spill",
+   "title": "Spill",
+   "path": "/spill/",
+   "repo": "cedwyn-spill",
+   "release_count": 0,
+   "branches": [
+    "chatgpt/fixed-catalogue-intake-2026-11-15",
+    "feat/source-assessment-intake",
+    "fix/apex-datro-spill-routing",
+    "fix/source-form-draft-persistence",
+    "fix/spill-page-assets-served-by-worker",
+    "main",
+    "night-site/2026-11-09-links",
+    "pally/mobile-chart-labels-2026-11-14",
+    "pally/tag-and-bag-contract-2026-11-14",
+    "principles/operating-charter-2026-11-17",
+    "spill-retry-20261129"
+   ],
+   "branch_count": 11,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "d01a824aeee13820f94025aeff20c671ad0ea03c24adb3d6dde86719ecd2903e"
+  },
+  {
+   "slot": 44,
+   "id": "analytics",
+   "title": "Analytics",
+   "path": "/analytics/",
+   "repo": "cedwyn-analytics",
+   "release_count": 0,
+   "branches": [
+    "docs/fix-split-source-2026-11-13",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06"
+   ],
+   "branch_count": 3,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "713a8124462dc4a6257596ae7789902eac577f580199fda2410959f4bd2fac02"
+  },
+  {
+   "slot": 45,
+   "id": "chubut-h3",
+   "title": "Chubut H3",
+   "path": "/chubut-h3/",
+   "repo": "cedwyn-chubut-h3",
+   "release_count": 0,
+   "branches": [
+    "docs/fix-split-source-2026-11-13",
+    "drop-slot-number-141",
+    "main",
+    "maintenance/update-source-of-truth-readme-2026-11-06"
+   ],
+   "branch_count": 4,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "9c61101b588d13684f4aa4135e56794c36f1a6408cd066cc188b0f36c7971a83"
+  },
+  {
+   "slot": 46,
+   "id": "garden",
+   "title": "Flower Garden",
+   "path": "/garden/",
+   "repo": "cedwyn-garden",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "a79467cf3e626be5c1efbcac5396d553eeccdbee21e3893b4312ca29adb04e53"
+  },
+  {
+   "slot": 47,
+   "id": "documentary",
+   "title": "Cedwyn · documentary",
+   "path": "/documentary/",
+   "repo": "cedwyn-documentary",
+   "release_count": 0,
+   "branches": [
+    "claude/fallback-scene-count-2026-11-23",
+    "main",
+    "night-site/2026-11-09-links",
+    "release/scene-127-reconstruction",
+    "work/script-structure-display-2026-11-12"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "2fdb1f09711292dc5d3424638084dc9e2a6f7edc0d17316187263bd8779aa224"
+  },
+  {
+   "slot": 48,
+   "id": "nomenclature",
+   "title": "Nomenclature",
+   "path": "/nomenclature/",
+   "repo": "cedwyn-nomenclature",
+   "release_count": 0,
+   "branches": [
+    "audit/parcel-interest-qualifiers-2026-11-07",
+    "main",
+    "night-site/2026-11-09-links",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 4,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "b974b7b5854b90f8ab4443f526be59aa20c66b3868239d10851afb9548e0a3c5"
+  },
+  {
+   "slot": 49,
+   "id": "records",
+   "title": "Primary Records",
+   "path": "/records/",
+   "repo": "cedwyn-records",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "7713c0863a65570a3a379f379ed11b8a49945a95c289b97c11f8e6644c7def8b"
+  },
+  {
+   "slot": 50,
+   "id": "fb2",
+   "title": "farmbook 2 · Today",
+   "path": "/fb2/",
+   "repo": null,
+   "release_count": null,
+   "branches": [],
+   "branch_count": null,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "204937bb45f15fc95d2e1e73cf8c1f2a1d4e1cfadb121de195c0ca626939a698"
+  },
+  {
+   "slot": 51,
+   "id": "nft-art",
+   "title": "The Garden Gallery",
+   "path": "/nft-art/",
+   "repo": "cedwyn-nft-art",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "b383a1082363d2c0c450411613aa22ae38d8aaa8d4454e61e1036f8c47f74a7d"
+  },
+  {
+   "slot": 52,
+   "id": "cyberspace",
+   "title": "The Digital Estate",
+   "path": "/cyberspace/",
+   "repo": "cedwyn-cyberspace",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "1e441028a6aedd104e9ead13910dae6b34a4cae33821a1e6d5f72d14d6ab6f50"
+  },
+  {
+   "slot": 53,
+   "id": "meeting",
+   "title": "The Council Chamber",
+   "path": "/meeting/",
+   "repo": "cedwyn-meeting",
+   "release_count": 0,
+   "branches": [
+    "fix/william-buckler-date-scene-20261115",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "dfba6ff8f831b4a4211cdcdc4246ed662d962c85b3af97d881fc89e4e79f7bf9"
+  },
+  {
+   "slot": 54,
+   "id": "emails",
+   "title": "The Post Office · Calendar",
+   "path": "/emails/",
+   "repo": "cedwyn-emails",
+   "release_count": 0,
+   "branches": [
+    "main",
+    "retire-cedwyn-manifest-20261128"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "46d2ca00648fd7f389cd2e7e4d0c87f3fae7e93a8e956ddf7110a2b484b939a1"
+  },
+  {
+   "slot": 55,
+   "id": "preservation",
+   "title": "Preservation Register",
+   "path": "/preservation/",
+   "repo": "cedwyn-preservation",
+   "release_count": 0,
+   "branches": [
+    "feature/issue-1-database-backed-webapp",
+    "main",
+    "preservation-categories-mobile",
+    "preservation-shell-v130",
+    "slotnav-56"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "b021e6ca38aeb21e77d6abdc4f6ba500b0c858d6f72f62b6f81346f76f7d10f8"
+  },
+  {
+   "slot": 56,
+   "id": "language-forensics",
+   "title": "Language Forensics",
+   "path": "/language-forensics/",
+   "repo": "coming-soon-57",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "7dd9055d0e89ad8e8493cc9d5b226d3acbe82987575c05f70d81562958937e46"
+  },
+  {
+   "slot": 57,
+   "id": "piano-hero",
+   "title": "Piano Hero",
+   "path": "/piano-hero/",
+   "repo": "cedwyn-piano-hero",
+   "release_count": 0,
+   "branches": [
+    "feat/piano-hero-horizontal-institution-score-2026-11-15",
+    "feat/piano-hero-pause-record-modal-2026-11-14",
+    "feat/piano-hero-sounding-key-labels-2026-11-15",
+    "feat/piano-hero-viewport-fit-floating-playback-2026-11-15",
+    "feature/yearly-disclosure-review-080",
+    "fix/piano-hero-073-init-referenceerror-2026-11-15",
+    "fix/piano-hero-account-for-site-header-2026-11-15",
+    "fix/piano-hero-css-cache-buster-2026-11-15",
+    "fix/piano-hero-fixed-key-width-readable-active-labels-2026-11-15",
+    "fix/piano-hero-score-height-exact-fit-2026-11-15",
+    "main",
+    "slotnav-58"
+   ],
+   "branch_count": 12,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "580d5b20d66e1bd4b47b23afb74a358a99638f88f562a3e488ed388969538a11"
+  },
+  {
+   "slot": 58,
+   "id": "uptime",
+   "title": "Uptime",
+   "path": "/uptime/",
+   "repo": "cedwyn-uptime",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "a7888f45db3c582b3e31c00634763e0107fe58a17ec97f6ff9409ae6e08bb42c"
+  },
+  {
+   "slot": 59,
+   "id": "ico",
+   "title": "ICO complaints",
+   "path": "/ico/",
+   "repo": null,
+   "release_count": null,
+   "branches": [],
+   "branch_count": null,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "5f212b5efbe46e08075ac2d2f4d466de252db6a4aabe70fcf29172641ca68396"
+  },
+  {
+   "slot": 60,
+   "id": "hive",
+   "title": "Hive",
+   "path": "/hive/",
+   "repo": "cedwyn-hive",
+   "release_count": 0,
+   "branches": [
+    "autonomy/estate-flywheel-architecture-2026-11",
+    "codex/hive-public-queue-fail-closed-v3-33",
+    "docs/apex-hive-source-of-truth",
+    "feat/github-issues-hive-integration-rebased-20261107",
+    "feat/github-issues-hive-ui-mcp-integration-20261107",
+    "feat/github-issues-queue-do-preview-20261106",
+    "feat/hive-front-door-enrollment",
+    "feat/hive-public-issue-lease-bridge-20261110",
+    "feat/swarm-mcp-20261218",
+    "fix/421-read-own-repo",
+    "fix/hive-split-repo-sources-20261106",
+    "fix/hive-split-repo-sources-main-20261110",
+    "fix/hubspot-append-only-task-bodies-2026-11-25",
+    "fix/mailbox-gate-enforcement-2026-11-08",
+    "fix/portable-hive-chat-wrangler-previews-2026-11-25",
+    "fix/private-hive-public-draft-board",
+    "fix/queue-lease-renew-pagination-20261107",
+    "fix/secure-browser-chat-post",
+    "fix/sqlite-atomic-issue-leases-20261107",
+    "main",
+    "maintenance/append-only-draft-protocol-2026-11-06",
+    "maintenance/append-only-draft-protocol-2026-11-06-rebased",
+    "maintenance/update-source-of-truth-readme-2026-11-06",
+    "maintenance/update-source-of-truth-readme-2026-11-06-rebased",
+    "ops/github-issue-queue-20261106",
+    "preview/hive-readme-20261106",
+    "principles/operating-charter-2026-11-17"
+   ],
+   "branch_count": 27,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "c5ed35cba5b75b2e4640a79ec64edcfa68e998cf0e2b735a20365869a9bab2aa"
+  },
+  {
+   "slot": 61,
+   "id": "theories",
+   "title": "Theories",
+   "path": "/theories/",
+   "repo": "cedwyn-theories",
+   "release_count": 0,
+   "branches": [
+    "claude/propose-a-theory",
+    "claude/th-07-and-slot-label",
+    "claude/theories-dead-links-2026-11-24",
+    "dashboard-v0.3.0",
+    "main"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "e7c9a005b3a8d26aba20fa126a323038deefcdc65c647ad11e081d62415fb75c"
+  },
+  {
+   "slot": 62,
+   "id": "peekaboo",
+   "title": "Peekaboo",
+   "path": "/peekaboo/",
+   "repo": "cedwyn-peekaboo",
+   "release_count": 0,
+   "branches": [
+    "drop-slot-number-141",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "e7c70a433cc7de6f9402a5d4341a9c61590b932cf7c2d531f92d0dff948ff1aa"
+  },
+  {
+   "slot": 63,
+   "id": "bloculous",
+   "title": "Bloculous",
+   "path": "/bloculous/",
+   "repo": "cedwyn-bloculous",
+   "release_count": 0,
+   "branches": [
+    "main",
+    "no-hardcoded-slot"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "b0bcd2be5dab5a9e1c40f860d9e0726fc58bdba6c9feec8a4fb0407b24cb0de1"
+  },
+  {
+   "slot": 64,
+   "id": "garden-store",
+   "title": "Garden Store",
+   "path": "/garden-store/",
+   "repo": "cedwyn-garden-store",
+   "release_count": 0,
+   "branches": [
+    "chatgpt/plant-story-crosslinks-2026-12-01",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "8643c7b0d51ebe14a6ffb2574ec542618858e4de7892cf4e0490a98a9b4bf0a2"
+  },
+  {
+   "slot": 65,
+   "id": "molt",
+   "title": "Molt",
+   "path": "/molt/",
+   "repo": "cedwyn-molt",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "f4424cbd7901f0f28a04cc244de871a134090b23c2096def702d2968d4b39ca4"
+  },
+  {
+   "slot": 66,
+   "id": "gifts",
+   "title": "Gifts",
+   "path": "/gifts/",
+   "repo": "cedwyn-gifts",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "1d60c1aca161277298e5def864fd4d606457836233433a909e7b156d950e1c66"
+  },
+  {
+   "slot": 67,
+   "id": "erp",
+   "title": "ERP",
+   "path": "/erp/",
+   "repo": "cedwyn-erp",
+   "release_count": 1,
+   "branches": [
+    "erp-catalogue-emails-0.0.3",
+    "main"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {
+    "(commit target — no branch recorded)": 1
+   },
+   "latest": {
+    "tag": "v0.0.1",
+    "name": "ERP 0.0.1",
+    "target": "9fe1ab71251c6ca1cba09962e9103cfca8aa40df",
+    "published": "2026-11-10T12:18:09Z",
+    "url": "https://github.com/unclehowell/cedwyn-erp/releases/tag/v0.0.1"
+   },
+   "releases": [
+    {
+     "tag": "v0.0.1",
+     "name": "ERP 0.0.1",
+     "target": "9fe1ab71251c6ca1cba09962e9103cfca8aa40df",
+     "published": "2026-11-10T12:18:09Z",
+     "url": "https://github.com/unclehowell/cedwyn-erp/releases/tag/v0.0.1"
+    }
+   ],
+   "sha256": "62e72c7c1c87b509858b18958d1444c83b6078efdee64c7b1d4bd31b6fe8740a"
+  },
+  {
+   "slot": 68,
+   "id": "military",
+   "title": "Military Involvement",
+   "path": "/military/",
+   "repo": "cedwyn-military",
+   "release_count": 0,
+   "branches": [
+    "main",
+    "no-hardcoded-slot"
+   ],
+   "branch_count": 2,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "772e584e57e6f80539a961b609e651bd8229ab10437f8b96f6a78c6b31ca5343"
+  },
+  {
+   "slot": 69,
+   "id": "settings",
+   "title": "Display settings",
+   "path": "/settings/",
+   "repo": "cedwyn-settings",
+   "release_count": 0,
+   "branches": [
+    "main"
+   ],
+   "branch_count": 1,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "c91d25a7cdf3944312899d67a0460a3ba38240697b55759a8a6a4e35a802c2b3"
+  },
+  {
+   "slot": 70,
+   "id": "tweak",
+   "title": "Tweak",
+   "path": "/tweak/",
+   "repo": "cedwyn-tweak",
+   "release_count": 0,
+   "branches": [
+    "claude/refresh-status-2",
+    "main",
+    "pally/github-pages-fallback-20261220",
+    "tweak-dashboard-71",
+    "tweak-settings-modal"
+   ],
+   "branch_count": 5,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "8afbd83257cdef98912c489cd58eac65458b1652c3971a50109dc2e0425835d8"
+  },
+  {
+   "slot": 71,
+   "id": "preservation-reply",
+   "title": "Record Preservation Reply",
+   "path": "/preservation-reply/",
+   "repo": null,
+   "release_count": null,
+   "branches": [],
+   "branch_count": null,
+   "releases_per_branch": {},
+   "latest": null,
+   "releases": [],
+   "sha256": "5281c298277adebc34da0dbe6492e3b55ed59b836be784d5062f5b789d9813b6"
+  }
+ ]
+}
