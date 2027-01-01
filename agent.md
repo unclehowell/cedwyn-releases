@@ -69,10 +69,28 @@ Data pipeline:
 
 ## Preview and deploy gates
 
-- Cloudflare preview: this repo is served for `/releases/` by the estate
-  build from `main`. No preview deployment exists for this draft PR. The
-  owner must name the deploy path / preview before any deploy. No URL is
-  announced.
+- Cloudflare Pages: creating project `cedwyn-releases` failed with error
+  8000027 (account project limit reached). No Pages project was created and
+  no existing project was reused.
+- Preview deployment: a dedicated Cloudflare Worker
+  `cedwyn-releases-preview` (account 42a4a8d7bfb96321118ada213638d050,
+  workers.dev subdomain `righteous`) serves the PR head commit
+  `3389da13c7cb9a14dbad74f39e51f78f79f463eb` files (`index.html`,
+  `data.json`, `rereleases.json`, `slice.json`) at
+  https://cedwyn-releases-preview.righteous.workers.dev/ . It is isolated
+  from the apex, the estate Pages project and every other project. It reads
+  the branch files from GitHub at the pinned commit, so the pinned SHA must
+  be updated (redeploy the Worker) after a new commit. It is a preview only,
+  not a deploy path.
+- Preview render check (external, 1 Jan 2027): public URL fetched and
+  rendered in a headless browser from outside the VM: title
+  `Releases · Buckler Family Estate`; 71 cards; 71 gauges (34 wider than
+  0%, 37 at 0%); stats 209 / 34 / 33 / 4 / 84; `Showing 71 of 71
+  webapps.`; Dartboard modal 10 entries with sources; Wales modal 84
+  entries, `0.54.0` dated `2026-12-28`, CHANGELOG link. `/nope` gives 404.
+- Deploy gate: the live `https://bucklerfamily.estate/releases/` is served
+  by the estate build from `main`. Nothing is deployed until the owner's
+  approval bundle.
 - GitHub Pages (`github.io`) mirror is published from the same root files;
   refresh it only in the owner's approval bundle, from the merge commit.
 - Live `https://bucklerfamily.estate/releases/` must be checked after the
@@ -89,6 +107,9 @@ Data pipeline:
   `CHANGELOG.md`, `agent.md` and `VERSION`; bump `VERSION` to the next
   patch (+0.0.1) and add a CHANGELOG entry. Merge only with the owner's
   approval bundle.
+- **Preview Worker:** delete Worker `cedwyn-releases-preview` (or disable
+  its workers.dev subdomain) in account
+  `42a4a8d7bfb96321118ada213638d050`. No other project or zone is touched.
 - **After deploy:** the estate build / mirror must be re-synced from the
   revert commit, then the live page checked. Never force-push `main`.
 - Tracker-era reference: the earlier tracker-only commit on `main` was

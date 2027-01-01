@@ -65,4 +65,9 @@ webapp cites no catalogue (EV) records, so its slice holds the full
 registry/release backend, hashed per app. The `github.io` mirror publishes
 from the same root files.
 
+Preview: a dedicated Cloudflare Worker `cedwyn-releases-preview` serves the
+PR branch head at https://cedwyn-releases-preview.righteous.workers.dev/ (pinned
+to the branch commit; not a deploy path). Cloudflare Pages project creation
+is blocked by the account project limit. Rollback: delete that Worker.
+
 Agent rules: see [agent.md](agent.md). Version: 1.0.0 (`VERSION`).

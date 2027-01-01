@@ -56,5 +56,14 @@ Format: version, date, then what changed. Each release bumps +0.0.1.
   re-releases with sources and release links; Wales modal: 84 CHANGELOG
   entries with CHANGELOG link. Only 404s are apex-only
   `/_cedwyn/ghf/ghf-boot.js` and `favicon.ico`.
+- External preview render (1 Jan 2027, public Cloudflare URL
+  https://cedwyn-releases-preview.righteous.workers.dev/ , no VM link):
+  title `Releases · Buckler Family Estate`; 71 cards; 71 gauges (34 wider
+  than 0%, 37 at 0%); stats 209 / 34 / 33 / 4 / 84; `Showing 71 of 71
+  webapps.`; Dartboard modal 10 entries with sources; Wales modal 84
+  entries, `0.54.0` dated `2026-12-28`, CHANGELOG link; `/nope` 404.
+  Served by Worker `cedwyn-releases-preview` pinned to PR head
+  `3389da13c7cb9a14dbad74f39e51f78f79f463eb`; Cloudflare Pages project
+  creation was blocked by the account project limit (error 8000027).
 - Not checked: the live `https://bucklerfamily.estate/releases/` page and
   the github.io mirror (need merge + deploy, which are gated).
