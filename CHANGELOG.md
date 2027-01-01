@@ -32,7 +32,7 @@ Format: version, date, then what changed. Each release bumps +0.0.1.
 
 ### Added
 - `rereleases.json`: explicit re-release signal (compact; 45 slots with
-  data, `c`/`l`/`r` records, 209 entries).
+  data, `c`/`l`/`g` records, 209 entries).
 - `refresh_rereleases.py`: repeatable refresh of `rereleases.json` from
   live repos (CHANGELOG, `VERSION`/`.version`, `releases.atom`).
 - `VERSION`: 1.0.0.

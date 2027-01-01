@@ -44,7 +44,8 @@ Data pipeline:
 
 - `python3 refresh_rereleases.py` fetches CHANGELOG version headings,
   `VERSION`/`.version` and `releases.atom` for every mapped repo and writes
-  `rereleases.json` (compact; `gh`/`cl`/`gh+cl` sources per entry).
+  `rereleases.json` (compact; `g` groups versions by `date|source`, with
+  `gh`/`cl`/`gh+cl` sources).
 - `data.json` (registry, branches, GitHub Releases per branch) and
   `slice.json` (`sync_slice.py`) are unchanged in this release. Folding
   `rereleases.json` into the slice is queued for the next release (+0.0.1).

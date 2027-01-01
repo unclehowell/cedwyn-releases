@@ -9,7 +9,8 @@ needs a working github.io fallback for when bucklerfamily.estate is down.
 ## This webapp's slice
 - Backend: `data.json` (71 slots, branches, GitHub Releases per branch)
   plus `rereleases.json` (explicit re-release signal: `c` current version,
-  `l` CHANGELOG path, `r` dated re-release entries per slot). `index.html` loads both, merges them,
+  `l` CHANGELOG path, `g` re-release entries grouped by date and source
+  per slot). `index.html` loads both, merges them,
   caches the last good merged copy on the visitor's device, and shows the
   snapshot age — so a stale copy cannot pass as current.
 - `slice.json` is generated from `data.json` by `sync_slice.py`, never
