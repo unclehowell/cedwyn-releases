@@ -12,7 +12,8 @@ and branch activity without an explicit version are NOT counted. GAP slots
 (no repo in data.json) get no invented count.
 
 Output (compact, one record per mapped slot with data):
-  apps[slot] = {c: current version, l: changelog path, r: [[version, date, source], ...]}
+  apps[slot] = {c: current version, l: changelog path,
+                g: {"YYYY-MM-DD|source": [versions...], ...}}
 where source is gh (GitHub Release), cl (CHANGELOG.md) or gh+cl (both).
 
 Writes rereleases.json only. data.json (registry, branches, GitHub Releases
@@ -120,6 +121,10 @@ def get_repo(repo):
     return repo, info
 
 
+def version_key(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v))
+
+
 def main():
     data = json.loads((HERE / "data.json").read_text())
     apps = data["apps"]
@@ -143,19 +148,19 @@ def main():
         for version, date in releases.items():
             if date >= BASELINE:
                 merged.setdefault(version, [date, False, False])[2] = True
-        entries = [
-            [v, d.isoformat(),
-             ("gh" if gh else "") + ("+cl" if cl and gh else ("cl" if cl else ""))]
-            for v, (d, cl, gh) in merged.items()
-        ]
-        entries.sort(key=lambda e: (e[1], e[0]), reverse=True)
+        groups = {}
+        for v, (d, cl, gh) in merged.items():
+            src = ("gh" if gh else "") + ("+cl" if cl and gh else ("cl" if cl else ""))
+            groups.setdefault(d.isoformat() + "|" + src, []).append(v)
+        g = {k: sorted(vs, key=version_key, reverse=True)
+             for k, vs in sorted(groups.items(), reverse=True)}
         rec = {}
         if info.get("version"):
             rec["c"] = info["version"]
         if info.get("changelog"):
             rec["l"] = info["changelog"]
-        if entries:
-            rec["r"] = entries
+        if g:
+            rec["g"] = g
         if rec:
             out_apps[key] = rec
 
@@ -163,8 +168,8 @@ def main():
            "baseline": BASELINE.isoformat(), "apps": out_apps}
     (HERE / "rereleases.json").write_text(
         json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n")
-    total = sum(len(v.get("r", [])) for v in out_apps.values())
-    ever = sum(1 for v in out_apps.values() if v.get("r"))
+    total = sum(sum(len(vs) for vs in v.get("g", {}).values()) for v in out_apps.values())
+    ever = sum(1 for v in out_apps.values() if v.get("g"))
     print(f"rereleases.json: {total} explicit re-releases across {ever} webapps")
 
 
