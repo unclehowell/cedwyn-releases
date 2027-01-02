@@ -1,5 +1,11 @@
 # Changelog — The Release Machine (cedwyn-releases)
 
+## [Unreleased]
+
+### Changed
+- On 2 Jan 2027, the isolated PR #8 preview moved to the separate `cedwyn-labs` Cloudflare account. New version URL: https://4565ef1e-cedwyn-releases-preview.cedwyn-labs.workers.dev/; external check returned HTTP 200 with the expected page title and pinned commit marker `3389da13`. The former primary-account preview Worker was removed only after verification. No apex, DNS or production route changed.
+
+
 All notable changes to this webapp (slot 40 of 71, `/releases/`).
 Format: version, date, then what changed. Each release bumps +0.0.1.
 
@@ -57,7 +63,7 @@ Format: version, date, then what changed. Each release bumps +0.0.1.
   entries with CHANGELOG link. Only 404s are apex-only
   `/_cedwyn/ghf/ghf-boot.js` and `favicon.ico`.
 - External preview render (1 Jan 2027, public Cloudflare URL
-  https://cedwyn-releases-preview.righteous.workers.dev/ , no VM link):
+  https://4565ef1e-cedwyn-releases-preview.cedwyn-labs.workers.dev/ , no VM link):
   title `Releases · Buckler Family Estate`; 71 cards; 71 gauges (34 wider
   than 0%, 37 at 0%); stats 209 / 34 / 33 / 4 / 84; `Showing 71 of 71
   webapps.`; Dartboard modal 10 entries with sources; Wales modal 84
