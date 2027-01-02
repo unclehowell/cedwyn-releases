@@ -48,6 +48,11 @@ count.
 5. Lodge the run and any GAP/mapping finding as an issue in
    unclehowell/cedwyn-releases in the same bundle.
 
+## Cloudflare preview (PR #8)
+- Current version URL (2 Jan 2027): https://4565ef1e-cedwyn-releases-preview.cedwyn-labs.workers.dev/; stable host: https://cedwyn-releases-preview.cedwyn-labs.workers.dev/.
+- The preview is pinned to `3389da13c7cb9a14dbad74f39e51f78f79f463eb`. External browser check returned HTTP 200, title `Releases · Buckler Family Estate` and the expected `x-preview-commit` marker. The Worker has no resource bindings or custom routes.
+- The primary-account preview was retired after the replacement was verified. No production zone, apex route or data store was moved.
+
 ## Fallback mirror
 Publish this repo's root (`index.html`, `data.json`, `rereleases.json`,
 `slice.json`) as the github.io mirror so visitors land somewhere working
