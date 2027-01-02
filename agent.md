@@ -73,15 +73,18 @@ Data pipeline:
   8000027 (account project limit reached). No Pages project was created and
   no existing project was reused.
 - Preview deployment: a dedicated Cloudflare Worker
-  `cedwyn-releases-preview` (account 42a4a8d7bfb96321118ada213638d050,
-  workers.dev subdomain `righteous`) serves the PR head commit
-  `3389da13c7cb9a14dbad74f39e51f78f79f463eb` files (`index.html`,
-  `data.json`, `rereleases.json`, `slice.json`) at
-  https://cedwyn-releases-preview.righteous.workers.dev/ . It is isolated
-  from the apex, the estate Pages project and every other project. It reads
-  the branch files from GitHub at the pinned commit, so the pinned SHA must
-  be updated (redeploy the Worker) after a new commit. It is a preview only,
-  not a deploy path.
+  `cedwyn-releases-preview` now runs in the separate `cedwyn-labs` account
+  (moved 2 Jan 2027) at
+  https://cedwyn-releases-preview.cedwyn-labs.workers.dev/ . The current PR #8
+  version is https://4565ef1e-cedwyn-releases-preview.cedwyn-labs.workers.dev/.
+  It serves the PR snapshot commit
+  `3389da13c7cb9a14dbad74f39e51f78f79f463eb` files (`index.html`, `data.json`,
+  `rereleases.json`, `slice.json`) and is isolated from the apex, the estate
+  Pages project and every other project. It reads the branch files from GitHub
+  at the pinned commit, so the pinned SHA must be updated (redeploy the Worker)
+  after a new commit. External check on 2 Jan 2027 returned HTTP 200, the
+  expected page title and source commit header. The old primary-account Worker
+  was removed after verification. This is a preview only, not a deploy path.
 - Preview render check (external, 1 Jan 2027): public URL fetched and
   rendered in a headless browser from outside the VM: title
   `Releases · Buckler Family Estate`; 71 cards; 71 gauges (34 wider than
@@ -108,8 +111,8 @@ Data pipeline:
   patch (+0.0.1) and add a CHANGELOG entry. Merge only with the owner's
   approval bundle.
 - **Preview Worker:** delete Worker `cedwyn-releases-preview` (or disable
-  its workers.dev subdomain) in account
-  `42a4a8d7bfb96321118ada213638d050`. No other project or zone is touched.
+  its workers.dev subdomain) in the secondary `cedwyn-labs` account. No
+  primary production project, zone, or route is touched.
 - **After deploy:** the estate build / mirror must be re-synced from the
   revert commit, then the live page checked. Never force-push `main`.
 - Tracker-era reference: the earlier tracker-only commit on `main` was
