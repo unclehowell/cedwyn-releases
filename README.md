@@ -66,8 +66,13 @@ registry/release backend, hashed per app. The `github.io` mirror publishes
 from the same root files.
 
 Preview: a dedicated Cloudflare Worker `cedwyn-releases-preview` serves the
-PR branch head at https://cedwyn-releases-preview.righteous.workers.dev/ (pinned
-to the branch commit; not a deploy path). Cloudflare Pages project creation
-is blocked by the account project limit. Rollback: delete that Worker.
+PR snapshot from the separate `cedwyn-labs` Cloudflare account:
+https://4565ef1e-cedwyn-releases-preview.cedwyn-labs.workers.dev/ (stable host
+https://cedwyn-releases-preview.cedwyn-labs.workers.dev/). It is pinned to
+commit `3389da13c7cb9a14dbad74f39e51f78f79f463eb`; HTTP 200 and the expected
+page title/source marker were externally verified on 2 Jan 2027. The old
+primary-account preview was removed after verification. The preview is not a
+deploy path. Cloudflare Pages project creation remains blocked by the account
+project limit. Rollback: delete the preview Worker in the secondary account.
 
 Agent rules: see [agent.md](agent.md). Version: 1.0.0 (`VERSION`).
